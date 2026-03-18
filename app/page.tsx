@@ -34,10 +34,10 @@ export default function ImpugnacaoIptuPage() {
                 {/* CABEÇALHO */}
                 <div className="text-center mb-8">
                     <h1 className="text-gray-800 font-bold text-2xl md:text-3xl mb-1 tracking-tight">
-                        TÍTULO
+                        REQUERIMENTO ESPECÍFICIO
                     </h1>
                     <h2 className="text-pv-green-600 font-bold text-xl md:text-2xl">
-                        SUBTÍTULO
+                        IMPUGNAÇÃO DE INDEFERIMENTO DO SIMPLES NACIONAL
                     </h2>
                 </div>
 

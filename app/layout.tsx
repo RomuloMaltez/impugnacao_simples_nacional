@@ -12,8 +12,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-    title: "SEMEC - Modelo de Formulário",
-    description: "Modelo de formulário",
+    title: "SEMEC - Impugnação de Indeferimento do Simples Nacional",
+    description: "Requerimento Específico - Impugnação de Indeferimento do Simples Nacional",
 };
 
 export default function RootLayout({

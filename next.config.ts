@@ -1,10 +1,10 @@
-import type { NextConfig } from "next";
+// import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-    assetPrefix: "/semec/form-iptu-reclamacao",
-    images: {
-        unoptimized: true,
-    },
-};
+// const nextConfig: NextConfig = {
+//     assetPrefix: "/semec/impugnacao_simples_nacional",
+//     images: {
+//         unoptimized: true,
+//     },
+// };
 
-export default nextConfig;
+// export default nextConfig;
